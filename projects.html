@@ -1,0 +1,143 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Projects — Hugues V. MEL</title>
+  </head>
+  <body class="bg-slate-950 text-slate-100">
+    <header class="sticky top-0 z-50 bg-slate-900/90 text-slate-100 backdrop-blur-md shadow-md border-b border-slate-800">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16 px-2 sm:px-0">
+          <div class="flex items-center gap-3">
+            <img src="Photomel.jpg" alt="picture of Hugues" class="h-10 w-10 rounded-full object-cover border-2 border-teal-400 shadow-sm" />
+            <div>
+              <p class="text-sm font-semibold tracking-tight">Hugues V. MEL</p>
+            </div>
+          </div>
+
+          <nav class="hidden md:flex space-x-8 text-sm font-medium">
+            <a href="index.html" class="text-slate-300 hover:text-teal-400 transition-colors duration-200">Home</a>
+            <a href="projects.html" class="text-teal-400 hover:text-teal-300 transition-colors duration-200">Projects</a>
+            <a href="contact.html" class="text-slate-300 hover:text-teal-400 transition-colors duration-200">Contact</a>
+          </nav>
+
+          <div class="md:hidden">
+            <button id="mobile-menu-btn" type="button" class="inline-flex items-center justify-center p-2 rounded-md text-slate-400 hover:text-teal-400 hover:bg-slate-800 focus:outline-none transition-colors duration-200" aria-label="Toggle menu" aria-expanded="false">
+              <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <nav id="mobile-menu" class="hidden md:hidden bg-slate-900 border-b border-slate-800 px-4 pt-2 pb-4 space-y-2 text-base font-medium shadow-inner">
+        <a href="index.html" class="block px-3 py-2 rounded-md text-slate-300 hover:text-teal-400 hover:bg-slate-800 transition-colors duration-200">Home</a>
+        <a href="projects.html" class="block px-3 py-2 rounded-md text-teal-400 hover:bg-slate-800 transition-colors duration-200">Projects</a>
+        <a href="contact.html" class="block px-3 py-2 rounded-md text-slate-300 hover:text-teal-400 hover:bg-slate-800 transition-colors duration-200">Contact</a>
+      </nav>
+    </header>
+
+    <script>
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+
+      mobileMenuBtn?.addEventListener('click', () => {
+        const isHidden = mobileMenu.classList.toggle('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+      });
+    </script>
+
+    <main class="max-w-6xl mx-auto px-4 py-20 sm:px-6 lg:px-8">
+      <div class="space-y-6 text-center">
+        <p class="inline-flex items-center justify-center rounded-full bg-teal-500/15 px-3 py-1 text-sm font-semibold text-teal-300">Projects</p>
+        <h1 class="text-4xl font-extrabold tracking-tight text-slate-50 sm:text-5xl">My project showcase</h1>
+        <p class="mx-auto max-w-3xl text-base leading-8 text-slate-300 sm:text-lg">A selection of projects I'm building as I learn web development. Each project highlights the skills I’m developing in HTML, CSS, JavaScript, and responsive design.</p>
+      </div>
+
+      <div class="mt-12 grid gap-6 lg:grid-cols-2">
+        <article class="rounded-3xl border border-slate-800 bg-slate-900/80 p-8 shadow-lg shadow-teal-500/5 transition duration-300 hover:-translate-y-1">
+          <span class="text-sm font-semibold uppercase tracking-[0.24em] text-teal-400">UI Design</span>
+          <h2 class="mt-4 text-2xl font-bold text-slate-100">Portfolio Landing Page</h2>
+          <p class="mt-3 text-slate-300 leading-7">A responsive hero section built with Tailwind CSS and modern layout patterns, designed to present my story and showcase my work clearly.</p>
+          <p class="mt-4 text-sm text-slate-400">Tech: HTML, Tailwind CSS, responsive design</p>
+        </article>
+
+        <article class="rounded-3xl border border-slate-800 bg-slate-900/80 p-8 shadow-lg shadow-teal-500/5 transition duration-300 hover:-translate-y-1">
+          <span class="text-sm font-semibold uppercase tracking-[0.24em] text-teal-400">Frontend</span>
+          <h2 class="mt-4 text-2xl font-bold text-slate-100">Interactive Navigation</h2>
+          <p class="mt-3 text-slate-300 leading-7">A mobile-first navigation menu with a toggle button and adaptive layout, created to provide a polished experience on all screen sizes.</p>
+          <p class="mt-4 text-sm text-slate-400">Tech: JavaScript, Tailwind CSS, accessibility</p>
+        </article>
+
+        <article class="rounded-3xl border border-slate-800 bg-slate-900/80 p-8 shadow-lg shadow-teal-500/5 transition duration-300 hover:-translate-y-1">
+          <span class="text-sm font-semibold uppercase tracking-[0.24em] text-teal-400">Learning</span>
+          <h2 class="mt-4 text-2xl font-bold text-slate-100">React Study Path</h2>
+          <p class="mt-3 text-slate-300 leading-7">A roadmap for mastering React core concepts, including component structure, state handling, and dynamic UI rendering.</p>
+          <p class="mt-4 text-sm text-slate-400">Tech: React, JavaScript, component-based UI</p>
+        </article>
+
+        <article class="rounded-3xl border border-slate-800 bg-slate-900/80 p-8 shadow-lg shadow-teal-500/5 transition duration-300 hover:-translate-y-1">
+          <span class="text-sm font-semibold uppercase tracking-[0.24em] text-teal-400">Future</span>
+          <h2 class="mt-4 text-2xl font-bold text-slate-100">Full Stack Goals</h2>
+          <p class="mt-3 text-slate-300 leading-7">A plan for building full stack projects by combining frontend UI with backend APIs, databases, and deployment practices.</p>
+          <p class="mt-4 text-sm text-slate-400">Tech: Node.js, Express, database concepts</p>
+        </article>
+      </div>
+    </main>
+
+    <footer class="border-t border-slate-800/70 bg-slate-950/80 backdrop-blur-sm">
+      <div class="max-w-6xl mx-auto px-4 py-12 sm:px-6 lg:px-8">
+        <div class="grid gap-8 md:grid-cols-3 mb-8">
+          <!-- About -->
+          <div class="space-y-3">
+            <h3 class="text-sm font-semibold uppercase tracking-wider text-teal-400">About</h3>
+            <p class="text-sm text-slate-400">Building a modern web presence with a focus on responsive design, polished UI, and real projects.</p>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="space-y-3">
+            <h3 class="text-sm font-semibold uppercase tracking-wider text-teal-400">Links</h3>
+            <ul class="space-y-2 text-sm text-slate-400">
+              <li><a href="index.html" class="hover:text-teal-400 transition-colors duration-200">Home</a></li>
+              <li><a href="projects.html" class="hover:text-teal-400 transition-colors duration-200">Projects</a></li>
+              <li><a href="contact.html" class="hover:text-teal-400 transition-colors duration-200">Contact</a></li>
+            </ul>
+          </div>
+
+          <!-- Social Media -->
+          <div class="space-y-3">
+            <h3 class="text-sm font-semibold uppercase tracking-wider text-teal-400">Connect</h3>
+            <div class="flex gap-4">
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="inline-flex items-center justify-center h-10 w-10 rounded-full border border-slate-700 text-slate-400 hover:border-teal-400 hover:text-teal-400 transition duration-200">
+                <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v 3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                </svg>
+              </a>
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="inline-flex items-center justify-center h-10 w-10 rounded-full border border-slate-700 text-slate-400 hover:border-teal-400 hover:text-teal-400 transition duration-200">
+                <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                </svg>
+              </a>
+              <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter" class="inline-flex items-center justify-center h-10 w-10 rounded-full border border-slate-700 text-slate-400 hover:border-teal-400 hover:text-teal-400 transition duration-200">
+                <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2s9 5 20 5a9.5 9.5 0 00-9-5.5c4.75 2.25 7-7 7-7a10.6 10.6 0 01-9-5.5z" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Divider -->
+        <div class="border-t border-slate-800/50 pt-8">
+          <div class="flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-400">
+            <p>&copy; 2024 Hugues V. MEL. All rights reserved.</p>
+            <p>Designed & built with <span class="text-teal-400">passion</span> for web development</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
